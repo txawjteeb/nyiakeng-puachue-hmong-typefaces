@@ -1,13 +1,15 @@
 # Nyiakeng Puachue Hmong typefaces
 
-Five font families for the Nyiakeng Puachue Hmong script (U+1E100 to U+1E14F) with matching English and European letters, for video, print, web and phones.
+Seven font families for the Nyiakeng Puachue Hmong script (U+1E100 to U+1E14F) with matching English and European letters, for video, print, web and phones.
 
-![All five families](documentation/all-five.png)
+![All seven families](documentation/all-families.png)
 
 | Family | Styles | Look |
 | --- | --- | --- |
 | Nyiakeng Puachue Hmong Hand | Regular, Bold | Rounded handwriting that leans right. Three versions of each letter take turns. |
 | Nyiakeng Puachue Hmong Pen | Regular | Quick ballpoint writing. Five versions of each letter take turns. |
+| Nyiakeng Puachue Hmong Brush | Regular, Italic | Paintbrush calligraphy in smooth ink. Italic has the stronger tilt. Three versions of each letter take turns. |
+| Nyiakeng Puachue Hmong DryBrush | Regular, Italic | The same brush running dry, with bristle streaks. Best for large titles. |
 | Nyiakeng Puachue Hmong Future | Regular, Italic | Geometric, with angled stroke ends. |
 | Nyiakeng Puachue Hmong Pixel 8 | Regular | 8-bit game style. Sharpest at multiples of 12 px. |
 | Nyiakeng Puachue Hmong Pixel 16 | Regular | 16-bit game style. Sharpest at multiples of 20 px. |
@@ -33,7 +35,7 @@ fontbakery check-googlefonts fonts/ttf/NyiakengPuachueHmongFuture-*.ttf
 
 **AI tools were used.** The letter drawings, font files and checks in this repository were produced with Claude, an AI system by Anthropic. David chose and directed the styles, and reviewed and approved the letters.
 
-The Hmong letter proportions in **Hand** and **Pen** were traced from [Noto Serif NP Hmong](https://github.com/notofonts/nyiakeng-puachue-hmong) (SIL Open Font License). **Future**, **Pixel 8** and **Pixel 16** were drawn new, with Noto used as a reference for how each letter is formed.
+The Hmong letter proportions in **Hand**, **Pen**, **Brush** and **DryBrush** were traced from [Noto Serif NP Hmong](https://github.com/notofonts/nyiakeng-puachue-hmong) (SIL Open Font License). **Future**, **Pixel 8** and **Pixel 16** were drawn new, with Noto used as a reference for how each letter is formed.
 
 ## License
 

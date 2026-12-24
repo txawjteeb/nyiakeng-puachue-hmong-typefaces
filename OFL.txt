@@ -1,5 +1,7 @@
 Copyright 2026 The Nyiakeng Puachue Hmong Hand Project Authors (https://github.com/txawjteeb/nyiakeng-puachue-hmong-typefaces)
 Copyright 2026 The Nyiakeng Puachue Hmong Pen Project Authors (https://github.com/txawjteeb/nyiakeng-puachue-hmong-typefaces)
+Copyright 2026 The Nyiakeng Puachue Hmong Brush Project Authors (https://github.com/txawjteeb/nyiakeng-puachue-hmong-typefaces)
+Copyright 2026 The Nyiakeng Puachue Hmong DryBrush Project Authors (https://github.com/txawjteeb/nyiakeng-puachue-hmong-typefaces)
 Copyright 2026 The Nyiakeng Puachue Hmong Future Project Authors (https://github.com/txawjteeb/nyiakeng-puachue-hmong-typefaces)
 Copyright 2026 The Nyiakeng Puachue Hmong Pixel 8 Project Authors (https://github.com/txawjteeb/nyiakeng-puachue-hmong-typefaces)
 Copyright 2026 The Nyiakeng Puachue Hmong Pixel 16 Project Authors (https://github.com/txawjteeb/nyiakeng-puachue-hmong-typefaces)
