@@ -33,7 +33,7 @@ fontbakery check-googlefonts fonts/ttf/NyiakengPuachueHmongFuture-*.ttf
 
 ## How these were made
 
-**AI tools were used.** The letter drawings, font files and checks in this repository were produced with Claude, an AI system by Anthropic. txawjteeb chose and directed the styles, and reviewed and approved the letters.
+**AI tools were used.** The letter drawings, font files and checks in this repository were produced with Claude, an AI system by Anthropic. The project owner, a fluent reader of the script, chose and directed the styles, and reviewed and approved the letters.
 
 The Hmong letter proportions in **Hand**, **Pen**, **Brush** and **DryBrush** were traced from [Noto Serif NP Hmong](https://github.com/notofonts/nyiakeng-puachue-hmong) (SIL Open Font License). **Future**, **Pixel 8** and **Pixel 16** were drawn new, with Noto used as a reference for how each letter is formed.
 
