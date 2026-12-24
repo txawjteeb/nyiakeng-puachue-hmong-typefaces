@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caron" format="2">
+  <advance width="330"/>
+  <unicode hex="02C7"/>
+  <outline>
+    <contour>
+      <point x="211" y="528"/>
+      <point x="198" y="533"/>
+      <point x="187" y="541"/>
+      <point x="177" y="551"/>
+      <point x="169" y="562"/>
+      <point x="161" y="574"/>
+      <point x="153" y="585"/>
+      <point x="145" y="597"/>
+      <point x="136" y="608"/>
+      <point x="128" y="619"/>
+      <point x="119" y="630"/>
+      <point x="112" y="642"/>
+      <point x="107" y="655"/>
+      <point x="106" y="669"/>
+      <point x="109" y="682"/>
+      <point x="116" y="694"/>
+      <point x="126" y="704"/>
+      <point x="139" y="710"/>
+      <point x="153" y="713"/>
+      <point x="166" y="711"/>
+      <point x="179" y="706"/>
+      <point x="190" y="697"/>
+      <point x="198" y="686"/>
+      <point x="205" y="673"/>
+      <point x="211" y="661"/>
+      <point x="217" y="648"/>
+      <point x="224" y="636"/>
+      <point x="231" y="624"/>
+      <point x="241" y="622"/>
+      <point x="251" y="631"/>
+      <point x="262" y="640"/>
+      <point x="274" y="649"/>
+      <point x="285" y="656"/>
+      <point x="297" y="664"/>
+      <point x="309" y="671"/>
+      <point x="321" y="679"/>
+      <point x="333" y="686"/>
+      <point x="346" y="689"/>
+      <point x="359" y="683"/>
+      <point x="366" y="671"/>
+      <point x="366" y="657"/>
+      <point x="358" y="646"/>
+      <point x="349" y="635"/>
+      <point x="341" y="623"/>
+      <point x="332" y="612"/>
+      <point x="323" y="602"/>
+      <point x="314" y="591"/>
+      <point x="304" y="581"/>
+      <point x="294" y="572"/>
+      <point x="283" y="562"/>
+      <point x="273" y="553"/>
+      <point x="263" y="543"/>
+      <point x="252" y="535"/>
+      <point x="239" y="529"/>
+      <point x="225" y="526"/>
+    </contour>
+  </outline>
+</glyph>

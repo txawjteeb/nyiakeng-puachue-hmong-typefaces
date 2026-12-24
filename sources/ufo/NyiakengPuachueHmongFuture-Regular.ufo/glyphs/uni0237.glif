@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0237" format="2">
+  <advance width="566"/>
+  <unicode hex="0237"/>
+  <outline>
+    <contour>
+      <point x="245" y="-438" type="qcurve" smooth="yes"/>
+      <point x="84" y="-438" type="line"/>
+      <point x="170" y="-282" type="line"/>
+      <point x="242" y="-282" type="line" smooth="yes"/>
+      <point x="260" y="-282"/>
+      <point x="290" y="-270"/>
+      <point x="313" y="-247"/>
+      <point x="325" y="-216"/>
+      <point x="325" y="-199" type="qcurve" smooth="yes"/>
+      <point x="325" y="914" type="line"/>
+      <point x="481" y="1000" type="line"/>
+      <point x="481" y="-202" type="line" smooth="yes"/>
+      <point x="481" y="-248"/>
+      <point x="445" y="-335"/>
+      <point x="378" y="-402"/>
+      <point x="291" y="-438"/>
+    </contour>
+  </outline>
+</glyph>

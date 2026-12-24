@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotaccent" format="2">
+  <advance width="250"/>
+  <unicode hex="02D9"/>
+  <outline>
+    <contour>
+      <point x="329" y="1123"/>
+      <point x="313" y="1123"/>
+      <point x="298" y="1127"/>
+      <point x="284" y="1134"/>
+      <point x="272" y="1145"/>
+      <point x="264" y="1158"/>
+      <point x="259" y="1173"/>
+      <point x="259" y="1189"/>
+      <point x="263" y="1204"/>
+      <point x="270" y="1217"/>
+      <point x="281" y="1229"/>
+      <point x="295" y="1236"/>
+      <point x="310" y="1241"/>
+      <point x="325" y="1241"/>
+      <point x="341" y="1237"/>
+      <point x="354" y="1229"/>
+      <point x="366" y="1219"/>
+      <point x="374" y="1205"/>
+      <point x="379" y="1190"/>
+      <point x="379" y="1175"/>
+      <point x="376" y="1160"/>
+      <point x="368" y="1146"/>
+      <point x="357" y="1135"/>
+      <point x="344" y="1127"/>
+    </contour>
+  </outline>
+</glyph>

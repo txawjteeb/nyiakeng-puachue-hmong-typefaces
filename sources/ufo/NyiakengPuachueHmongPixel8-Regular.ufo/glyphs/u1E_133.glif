@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="u1E133" format="2">
+  <unicode hex="1E133"/>
+  <outline>
+    <contour>
+      <point x="-300" y="900" type="line"/>
+      <point x="-400" y="900" type="line"/>
+      <point x="-400" y="1000" type="line"/>
+      <point x="-300" y="1000" type="line"/>
+    </contour>
+    <contour>
+      <point x="-500" y="1100" type="line"/>
+      <point x="-400" y="1100" type="line"/>
+      <point x="-400" y="1000" type="line"/>
+      <point x="-500" y="1000" type="line"/>
+    </contour>
+    <contour>
+      <point x="-200" y="1000" type="line"/>
+      <point x="-300" y="1000" type="line"/>
+      <point x="-300" y="1100" type="line"/>
+      <point x="-200" y="1100" type="line"/>
+    </contour>
+    <contour>
+      <point x="-400" y="1200" type="line"/>
+      <point x="-300" y="1200" type="line"/>
+      <point x="-300" y="1100" type="line"/>
+      <point x="-400" y="1100" type="line"/>
+    </contour>
+  </outline>
+</glyph>

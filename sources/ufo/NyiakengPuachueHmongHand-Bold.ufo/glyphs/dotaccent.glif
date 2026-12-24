@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotaccent" format="2">
+  <advance width="214"/>
+  <unicode hex="02D9"/>
+  <outline>
+    <contour>
+      <point x="155" y="535"/>
+      <point x="141" y="538"/>
+      <point x="128" y="543"/>
+      <point x="117" y="551"/>
+      <point x="106" y="560"/>
+      <point x="98" y="572"/>
+      <point x="93" y="585"/>
+      <point x="90" y="599"/>
+      <point x="90" y="613"/>
+      <point x="93" y="627"/>
+      <point x="98" y="640"/>
+      <point x="106" y="652"/>
+      <point x="116" y="661"/>
+      <point x="128" y="669"/>
+      <point x="141" y="674"/>
+      <point x="155" y="677"/>
+      <point x="169" y="677"/>
+      <point x="183" y="674"/>
+      <point x="196" y="669"/>
+      <point x="208" y="661"/>
+      <point x="218" y="651"/>
+      <point x="226" y="639"/>
+      <point x="231" y="626"/>
+      <point x="234" y="613"/>
+      <point x="234" y="599"/>
+      <point x="231" y="585"/>
+      <point x="226" y="572"/>
+      <point x="218" y="560"/>
+      <point x="208" y="550"/>
+      <point x="196" y="542"/>
+      <point x="183" y="537"/>
+      <point x="169" y="534"/>
+    </contour>
+  </outline>
+</glyph>

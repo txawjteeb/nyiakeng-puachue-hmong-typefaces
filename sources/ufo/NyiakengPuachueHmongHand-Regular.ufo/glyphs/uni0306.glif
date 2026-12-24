@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0306" format="2">
+  <unicode hex="0306"/>
+  <outline>
+    <contour>
+      <point x="-193" y="527"/>
+      <point x="-207" y="528"/>
+      <point x="-221" y="531"/>
+      <point x="-234" y="535"/>
+      <point x="-247" y="542"/>
+      <point x="-258" y="550"/>
+      <point x="-268" y="560"/>
+      <point x="-275" y="572"/>
+      <point x="-281" y="584"/>
+      <point x="-286" y="598"/>
+      <point x="-289" y="612"/>
+      <point x="-290" y="626"/>
+      <point x="-291" y="640"/>
+      <point x="-290" y="654"/>
+      <point x="-285" y="666"/>
+      <point x="-274" y="675"/>
+      <point x="-261" y="678"/>
+      <point x="-247" y="674"/>
+      <point x="-237" y="665"/>
+      <point x="-233" y="651"/>
+      <point x="-233" y="637"/>
+      <point x="-234" y="623"/>
+      <point x="-232" y="609"/>
+      <point x="-226" y="596"/>
+      <point x="-217" y="587"/>
+      <point x="-204" y="581"/>
+      <point x="-190" y="579"/>
+      <point x="-176" y="579"/>
+      <point x="-162" y="582"/>
+      <point x="-149" y="586"/>
+      <point x="-137" y="593"/>
+      <point x="-125" y="602"/>
+      <point x="-115" y="611"/>
+      <point x="-106" y="622"/>
+      <point x="-98" y="634"/>
+      <point x="-91" y="645"/>
+      <point x="-84" y="658"/>
+      <point x="-73" y="667"/>
+      <point x="-60" y="665"/>
+      <point x="-52" y="654"/>
+      <point x="-53" y="640"/>
+      <point x="-57" y="626"/>
+      <point x="-61" y="613"/>
+      <point x="-67" y="600"/>
+      <point x="-74" y="588"/>
+      <point x="-82" y="576"/>
+      <point x="-91" y="566"/>
+      <point x="-101" y="556"/>
+      <point x="-113" y="548"/>
+      <point x="-125" y="541"/>
+      <point x="-138" y="536"/>
+      <point x="-151" y="532"/>
+      <point x="-165" y="529"/>
+      <point x="-179" y="527"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="u1E145" format="2">
+  <advance width="1476"/>
+  <unicode hex="1E145"/>
+  <outline>
+    <contour>
+      <point x="1212" y="1402" type="line"/>
+      <point x="1520" y="1402" type="line"/>
+      <point x="1401" y="1246" type="line"/>
+      <point x="1304" y="1246" type="line"/>
+      <point x="622" y="17" type="line"/>
+      <point x="572" y="26" type="line"/>
+      <point x="414" y="1246" type="line"/>
+      <point x="221" y="1246" type="line"/>
+      <point x="340" y="1402" type="line"/>
+      <point x="551" y="1402" type="line"/>
+      <point x="676" y="436" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,9 @@
+fonttools
+brotli
+numpy
+shapely
+opencv-python-headless
+scikit-image
+uharfbuzz
+ufoLib2
+fontbakery[googlefonts]

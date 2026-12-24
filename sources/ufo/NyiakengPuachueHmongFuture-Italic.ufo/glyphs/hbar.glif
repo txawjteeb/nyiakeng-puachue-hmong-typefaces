@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hbar" format="2">
+  <advance width="1364"/>
+  <unicode hex="0127"/>
+  <outline>
+    <contour>
+      <point x="1280" y="697" type="qcurve" smooth="yes"/>
+      <point x="1143" y="51" type="line"/>
+      <point x="973" y="0" type="line"/>
+      <point x="1127" y="726" type="line" smooth="yes"/>
+      <point x="1131" y="745"/>
+      <point x="1126" y="780"/>
+      <point x="1109" y="811"/>
+      <point x="1082" y="834"/>
+      <point x="1049" y="846"/>
+      <point x="1030" y="846" type="qcurve" smooth="yes"/>
+      <point x="418" y="846" type="line"/>
+      <point x="249" y="51" type="line"/>
+      <point x="79" y="0" type="line"/>
+      <point x="311" y="1092" type="line"/>
+      <point x="184" y="1092" type="line"/>
+      <point x="303" y="1248" type="line"/>
+      <point x="344" y="1248" type="line"/>
+      <point x="366" y="1349" type="line"/>
+      <point x="536" y="1400" type="line"/>
+      <point x="504" y="1248" type="line"/>
+      <point x="777" y="1248" type="line"/>
+      <point x="658" y="1092" type="line"/>
+      <point x="471" y="1092" type="line"/>
+      <point x="451" y="1002" type="line"/>
+      <point x="1033" y="1002" type="line" smooth="yes"/>
+      <point x="1077" y="1002"/>
+      <point x="1163" y="970"/>
+      <point x="1232" y="910"/>
+      <point x="1276" y="830"/>
+      <point x="1289" y="740"/>
+    </contour>
+  </outline>
+</glyph>

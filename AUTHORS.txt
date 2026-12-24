@@ -1,0 +1,4 @@
+# Authors of the fonts in this repository.
+# Contributors belong in CONTRIBUTORS.txt.
+
+David (https://github.com/txawjteeb)

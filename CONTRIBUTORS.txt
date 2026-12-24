@@ -1,0 +1,6 @@
+# People and projects that contributed to this repository.
+
+David (https://github.com/txawjteeb)
+The Noto Project Authors (https://github.com/notofonts/nyiakeng-puachue-hmong): letter proportions in Hand and Pen
+
+# AI tools used: Claude, by Anthropic. See README.md.

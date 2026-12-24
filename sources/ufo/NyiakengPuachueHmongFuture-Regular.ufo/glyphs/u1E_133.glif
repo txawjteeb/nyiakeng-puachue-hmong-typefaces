@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="u1E133" format="2">
+  <unicode hex="1E133"/>
+  <outline>
+    <contour>
+      <point x="-922" y="1787" type="line" smooth="yes"/>
+      <point x="-922" y="1823"/>
+      <point x="-894" y="1890"/>
+      <point x="-842" y="1942"/>
+      <point x="-775" y="1970"/>
+      <point x="-739" y="1970" type="qcurve" smooth="yes"/>
+      <point x="-629" y="1970" type="line" smooth="yes"/>
+      <point x="-593" y="1970"/>
+      <point x="-526" y="1942"/>
+      <point x="-474" y="1890"/>
+      <point x="-446" y="1823"/>
+      <point x="-446" y="1787" type="qcurve" smooth="yes"/>
+      <point x="-446" y="1733" type="line" smooth="yes"/>
+      <point x="-446" y="1697"/>
+      <point x="-474" y="1630"/>
+      <point x="-526" y="1578"/>
+      <point x="-593" y="1550"/>
+      <point x="-629" y="1550" type="qcurve" smooth="yes"/>
+      <point x="-739" y="1550" type="line" smooth="yes"/>
+      <point x="-775" y="1550"/>
+      <point x="-842" y="1578"/>
+      <point x="-894" y="1630"/>
+      <point x="-922" y="1697"/>
+      <point x="-922" y="1733" type="qcurve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="-802" y="1785" type="qcurve" smooth="yes"/>
+      <point x="-802" y="1735" type="line" smooth="yes"/>
+      <point x="-802" y="1721"/>
+      <point x="-792" y="1698"/>
+      <point x="-774" y="1680"/>
+      <point x="-750" y="1670"/>
+      <point x="-737" y="1670" type="qcurve" smooth="yes"/>
+      <point x="-631" y="1670" type="line" smooth="yes"/>
+      <point x="-618" y="1670"/>
+      <point x="-594" y="1680"/>
+      <point x="-576" y="1698"/>
+      <point x="-566" y="1721"/>
+      <point x="-566" y="1735" type="qcurve" smooth="yes"/>
+      <point x="-566" y="1785" type="line" smooth="yes"/>
+      <point x="-566" y="1799"/>
+      <point x="-576" y="1822"/>
+      <point x="-594" y="1840"/>
+      <point x="-618" y="1850"/>
+      <point x="-631" y="1850" type="qcurve" smooth="yes"/>
+      <point x="-737" y="1850" type="line" smooth="yes"/>
+      <point x="-750" y="1850"/>
+      <point x="-774" y="1840"/>
+      <point x="-792" y="1822"/>
+      <point x="-802" y="1799"/>
+    </contour>
+  </outline>
+</glyph>

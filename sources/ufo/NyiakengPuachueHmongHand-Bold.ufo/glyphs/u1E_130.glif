@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="u1E130" format="2">
+  <unicode hex="1E130"/>
+  <outline>
+    <contour>
+      <point x="-206" y="751"/>
+      <point x="-218" y="757"/>
+      <point x="-228" y="767"/>
+      <point x="-232" y="781"/>
+      <point x="-232" y="795"/>
+      <point x="-228" y="808"/>
+      <point x="-224" y="822"/>
+      <point x="-220" y="836"/>
+      <point x="-217" y="849"/>
+      <point x="-213" y="863"/>
+      <point x="-210" y="877"/>
+      <point x="-207" y="891"/>
+      <point x="-204" y="904"/>
+      <point x="-201" y="918"/>
+      <point x="-196" y="932"/>
+      <point x="-191" y="945"/>
+      <point x="-184" y="957"/>
+      <point x="-179" y="970"/>
+      <point x="-168" y="980"/>
+      <point x="-155" y="981"/>
+      <point x="-143" y="972"/>
+      <point x="-140" y="959"/>
+      <point x="-138" y="945"/>
+      <point x="-137" y="931"/>
+      <point x="-137" y="917"/>
+      <point x="-138" y="903"/>
+      <point x="-140" y="889"/>
+      <point x="-143" y="875"/>
+      <point x="-146" y="861"/>
+      <point x="-149" y="847"/>
+      <point x="-151" y="833"/>
+      <point x="-154" y="819"/>
+      <point x="-156" y="805"/>
+      <point x="-159" y="791"/>
+      <point x="-162" y="778"/>
+      <point x="-168" y="765"/>
+      <point x="-178" y="755"/>
+      <point x="-192" y="750"/>
+    </contour>
+  </outline>
+</glyph>
