@@ -5,7 +5,7 @@ from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.feaLib.builder import addOpenTypeFeaturesFromString
 from fontTools.ttLib import TTFont, newTable
 import gfkit as K, latin as LT
-FAMILY='Nyiakeng Puachue Hmong Future'; VERSION='1.300'; SIDE=44; ANG=12
+FAMILY='Nyiakeng Puachue Hmong Future'; VERSION='1.301'; SIDE=44; ANG=12
 
 def segs(P):
     """Closed polygon -> true curves. Edges are labelled by the circle they lie on, so arcs and straights separate cleanly."""

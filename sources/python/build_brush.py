@@ -53,11 +53,11 @@ def build(fam,dry,deg,style):
     fea+=["} mark;"]+lm+[f"table GDEF {{ GlyphClassDef [{' '.join(list(base)+list(tops))}], , [{' '.join(list(mark)+list(mt_)+list(mb_))}], ; }} GDEF;"]
     fb=FontBuilder(1000*U,isTTF=True); fb.setupGlyphOrder(order); fb.setupCharacterMap(cm); fb.setupGlyf(gl); fb.setupHorizontalMetrics(mt)
     fb.setupHorizontalHeader(ascent=1120*U,descent=-300*U,lineGap=0,**(dict(caretSlopeRise=1000,caretSlopeRun=int(round(SL*1000))) if it else {}))
-    ps,nd=K.names(fam,style,'1.200',True); fb.setupNameTable(nd)
+    ps,nd=K.names(fam,style,'1.201',True); fb.setupNameTable(nd)
     fb.setupOS2(sTypoAscender=1120*U,sTypoDescender=-300*U,sTypoLineGap=0,usWinAscent=2240,usWinDescent=600,usWeightClass=400,fsType=0,fsSelection=(1 if it else 0x40)|0x80,version=4,sxHeight=880,sCapHeight=1310,achVendID='NONE')
     fb.setupPost(italicAngle=-float(deg) if it else 0); fb.font['head'].macStyle=2 if it else 0
     fea+=K.kern_fea(K.kern(fb.font,groups,2*SIDE,SL,80,10),groups); print(ps,'tallest mark',int(hi*U),'extent',[int(e*U) for e in ext])
-    K.add_features(fb.font,ps,'\n'.join(fea)); K.link_italic(fb.font,it); K.finish(fb.font,ps,'1.200',WIN)
+    K.add_features(fb.font,ps,'\n'.join(fea)); K.link_italic(fb.font,it); K.finish(fb.font,ps,'1.201',WIN)
 N='Nyiakeng Puachue Hmong '
 for d in (sys.argv[1:] or '01'): 
     for deg,st in ((9,'Regular'),(21,'Italic')): build(N+('DryBrush' if d=='1' else 'Brush'),int(d),deg,st)

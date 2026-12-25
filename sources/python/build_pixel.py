@@ -50,8 +50,8 @@ def build(fam, key, upm, px, get, L, MK, PN, top, gap, space, asc, desc):
     for n, (w, t) in base.items(): fea.append(f"  pos base {n} "+' '.join(f"<anchor {((w-1)//2 if k else w//2)*px} {(top+max(0, t-top))*px}> mark @T{k}" for k in by)+";")
     fea += ["} mark;"]+lm+[f"table GDEF {{ GlyphClassDef [{' '.join(list(base)+list(tops))}], , [{' '.join(list(mark)+list(mt_)+list(mb_))}], ; }} GDEF;"]
     fb = FontBuilder(upm, isTTF=True); fb.setupGlyphOrder(order); fb.setupCharacterMap(cm); fb.setupGlyf(gl); fb.setupHorizontalMetrics(mt); fb.setupHorizontalHeader(ascent=asc*px, descent=-desc*px, lineGap=0)
-    ps, nd = K.names(fam, 'Regular', '1.300'); fb.setupNameTable(nd)
+    ps, nd = K.names(fam, 'Regular', '1.301'); fb.setupNameTable(nd)
     fb.setupOS2(sTypoAscender=asc*px, sTypoDescender=-desc*px, sTypoLineGap=0, usWinAscent=max(asc, hi+lift)*px, usWinDescent=max(desc, -lo)*px, usWeightClass=400, fsType=0, fsSelection=0xC0, version=4, sxHeight=top*px, sCapHeight=top*px, achVendID='NONE'); fb.setupPost(); fb.font['head'].fontRevision = 1.0
-    K.add_features(fb.font, ps, "\n".join(fea)); K.finish(fb.font, ps, '1.300')
+    K.add_features(fb.font, ps, "\n".join(fea)); K.finish(fb.font, ps, '1.301')
 build('Nyiakeng Puachue Hmong Pixel 8', 'px8', 1200, 100, P.glyph8, P.E, P.EM, P.EP, 8, 1, 4, 14, 3)
 build('Nyiakeng Puachue Hmong Pixel 16', 'px16', 1000, 50, P.glyph16, P.X, P.XM, P.XP, 14, 2, 7, 23, 6)

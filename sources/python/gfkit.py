@@ -74,11 +74,12 @@ def kern_fea(pairs,groups):
     return f+["} kern;"]
 # ------------------------------------------------------------------ housekeeping
 LIC='This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+DESIGNER='Nyiakeng Puachue Mhong Committee'     # the group's own spelling
 NOTO='Copyright 2022 The Noto Project Authors (https://github.com/notofonts/nyiakeng-puachue-hmong)'
 def names(family,style,version,traced=False):
     ps=f"{family.replace(' ','')}-{style}"; c=f'Copyright 2026 The {family} Project Authors ({REPO})'+(', '+NOTO if traced else '')
     fam={} if len(family)<=31 else dict(typographicFamily=family,typographicSubfamily=style)     # long names: short fallback for old Windows programs
-    return ps,dict(familyName=family if not fam else 'NP Hmong '+family.split()[-1],styleName=style,**fam,uniqueFontIdentifier=f'{version};{ps}',fullName=f'{family} {style}',psName=ps,version=f'Version {version}',copyright=c,licenseDescription=LIC,licenseInfoURL='https://openfontlicense.org')
+    return ps,dict(familyName=family if not fam else 'NP Hmong '+family.split()[-1],styleName=style,**fam,uniqueFontIdentifier=f'{version};{ps}',fullName=f'{family} {style}',psName=ps,version=f'Version {version}',copyright=c,designer=DESIGNER,licenseDescription=LIC,licenseInfoURL='https://openfontlicense.org')
 def circle(font_gl,n,sl,upm):
     """Latin accent anchors for the dotted circle: centred, just above and just below."""
     g=font_gl[n]; xs=[p[0] for p in g.coordinates]; ys=[p[1] for p in g.coordinates]; m=(min(xs)+max(xs))//2; return m,max(ys),min(ys)

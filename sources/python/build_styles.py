@@ -4,7 +4,7 @@ from pen import *; import tracer as TR, gfkit as K, styles as ST, unicodedata as
 from fontTools.fontBuilder import FontBuilder
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.pens.cu2quPen import Cu2QuPen
-U=2; N='Nyiakeng Puachue Hmong '; VERSION='1.000'
+U=2; N='Nyiakeng Puachue Hmong '; VERSION='1.001'
 HMG=sorted(strokes.G); TONE=sorted(strokes.M); SMALL=set(range(0x1E137,0x1E13C))
 PUNCT=[c for c in sorted(strokes.P) if c!=0x25CC]; CH=[ord(c) for c in K.chars()]; ASC=set('bdfhklþđħłß')
 rot2=lambda p,c,a:np.c_[(p[:,0]-c[0])*math.cos(a)-(p[:,1]-c[1])*math.sin(a)+c[0],(p[:,0]-c[0])*math.sin(a)+(p[:,1]-c[1])*math.cos(a)+c[1]]
