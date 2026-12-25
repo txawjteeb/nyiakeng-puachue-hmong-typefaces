@@ -75,7 +75,7 @@ feature mark {
   pos base u1E127 <anchor 300 700> mark @T0 <anchor 300 700> mark @T1;
   pos base u1E128 <anchor 300 700> mark @T0 <anchor 300 700> mark @T1;
   pos base u1E129 <anchor 300 700> mark @T0 <anchor 300 700> mark @T1;
-  pos base u1E12A <anchor 300 700> mark @T0 <anchor 300 700> mark @T1;
+  pos base u1E12A <anchor 300 700> mark @T0 <anchor 250 700> mark @T1;
   pos base u1E12B <anchor 300 700> mark @T0 <anchor 250 700> mark @T1;
   pos base u1E12C <anchor 300 700> mark @T0 <anchor 300 700> mark @T1;
   pos base u1E137 <anchor 200 700> mark @T0 <anchor 150 700> mark @T1;
