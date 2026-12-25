@@ -9,7 +9,7 @@ def convert(ttf, fea, out):
         if len(g.unicodes) and g.unicodes[0] in (0x1E130,): pass
     i = u.info; nm = t['name'].getDebugName; o = t['OS/2']; h = t['hhea']; italic = t['post'].italicAngle
     i.familyName = nm(16) or nm(1); i.styleName = nm(17) or nm(2); i.styleMapFamilyName = nm(1); i.styleMapStyleName = nm(2).lower(); i.postscriptFontName = nm(6); i.postscriptFullName = nm(4)
-    i.unitsPerEm = t['head'].unitsPerEm; i.versionMajor, i.versionMinor = 1, 0; i.copyright = nm(0); i.openTypeNameLicense = nm(13); i.openTypeNameLicenseURL = nm(14); i.italicAngle = italic
+    i.unitsPerEm = t['head'].unitsPerEm; i.versionMajor, i.versionMinor = (int(v) for v in f"{t['head'].fontRevision:.3f}".split('.')); i.copyright = nm(0); i.openTypeNameLicense = nm(13); i.openTypeNameLicenseURL = nm(14); i.italicAngle = italic
     i.ascender = o.sTypoAscender; i.descender = o.sTypoDescender; i.xHeight = o.sxHeight; i.capHeight = o.sCapHeight
     i.openTypeOS2TypoAscender, i.openTypeOS2TypoDescender, i.openTypeOS2TypoLineGap = o.sTypoAscender, o.sTypoDescender, o.sTypoLineGap; i.openTypeOS2WinAscent, i.openTypeOS2WinDescent = o.usWinAscent, o.usWinDescent
     i.openTypeHheaAscender, i.openTypeHheaDescender, i.openTypeHheaLineGap = h.ascent, h.descent, h.lineGap; i.openTypeOS2WeightClass = o.usWeightClass; i.openTypeOS2Type = []; i.openTypeOS2Selection = [7]

@@ -61,7 +61,7 @@ for n,(mid,t) in base.items():
     lift=max(6,t-700); fea.append(f"  pos base {n} <anchor {int(round((mid+R.SL*(530+lift*.9))*U))} {int(round((750+lift)*U))}> mark @T;"); hi=max(hi,mh+lift)
 fea+=["} mark;"]+lm+[f"table GDEF {{ GlyphClassDef [{' '.join(list(base)+list(tops))}], , [{' '.join(list(mark)+list(mt_)+list(mb_))}], ; }} GDEF;"]
 fb=FontBuilder(1000*U,isTTF=True); fb.setupGlyphOrder(order); fb.setupCharacterMap(cm); fb.setupGlyf(gl); fb.setupHorizontalMetrics(mt); fb.setupHorizontalHeader(ascent=1120*U,descent=-300*U,lineGap=0)
-PS,nd=K.names(FAM,'Regular','1.000',True); fb.setupNameTable(nd)
+PS,nd=K.names(FAM,'Regular','1.200',True); fb.setupNameTable(nd)
 fb.setupOS2(sTypoAscender=1120*U,sTypoDescender=-300*U,sTypoLineGap=0,usWinAscent=int(max(1120,hi+15))*U,usWinDescent=int(max(300,-low+10))*U,usWeightClass=400,fsType=0,fsSelection=0xC0,version=4,sxHeight=680*U,sCapHeight=680*U,achVendID='NONE'); fb.setupPost(); fb.font['head'].fontRevision=1.0
 fea+=K.kern_fea(K.kern(fb.font,groups,56,R.SL,80,10),groups)
-K.add_features(fb.font, PS, '\n'.join(fea)); K.finish(fb.font,PS)
+K.add_features(fb.font, PS, '\n'.join(fea)); K.finish(fb.font,PS,'1.200')

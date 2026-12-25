@@ -7,7 +7,7 @@ from fontTools.ttLib import TTFont, newTable
 import strokes, hand
 
 import gfkit as K, latin as LT, styles as ST
-FAMILY = "Nyiakeng Puachue Hmong Hand"; VERSION = "1.000"
+FAMILY = "Nyiakeng Puachue Hmong Hand"; VERSION = "1.200"
 SIGNS = set(range(0x1E137, 0x1E13C)); SIDE = 40
 
 def glyph(conts, dx):
