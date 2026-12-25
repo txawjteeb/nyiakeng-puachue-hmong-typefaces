@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Idieresis" format="2">
+  <advance width="324"/>
+  <unicode hex="00CF"/>
+  <outline>
+    <contour>
+      <point x="-129" y="1640" type="qcurve" smooth="yes"/>
+      <point x="-129" y="1670"/>
+      <point x="-100" y="1719"/>
+      <point x="-51" y="1747"/>
+      <point x="-21" y="1747" type="qcurve" smooth="yes"/>
+      <point x="9" y="1747"/>
+      <point x="57" y="1717"/>
+      <point x="85" y="1668"/>
+      <point x="85" y="1639" type="qcurve" smooth="yes"/>
+      <point x="85" y="1609"/>
+      <point x="56" y="1561"/>
+      <point x="7" y="1533"/>
+      <point x="-22" y="1533" type="qcurve" smooth="yes"/>
+      <point x="-52" y="1533"/>
+      <point x="-100" y="1562"/>
+      <point x="-129" y="1611"/>
+    </contour>
+    <contour>
+      <point x="239" y="1640" type="qcurve" smooth="yes"/>
+      <point x="239" y="1670"/>
+      <point x="268" y="1719"/>
+      <point x="317" y="1747"/>
+      <point x="347" y="1747" type="qcurve" smooth="yes"/>
+      <point x="377" y="1747"/>
+      <point x="425" y="1717"/>
+      <point x="453" y="1668"/>
+      <point x="453" y="1639" type="qcurve" smooth="yes"/>
+      <point x="453" y="1609"/>
+      <point x="424" y="1561"/>
+      <point x="375" y="1533"/>
+      <point x="346" y="1533" type="qcurve" smooth="yes"/>
+      <point x="316" y="1533"/>
+      <point x="268" y="1562"/>
+      <point x="239" y="1611"/>
+    </contour>
+    <contour>
+      <point x="256" y="0" type="line"/>
+      <point x="68" y="0" type="line"/>
+      <point x="68" y="1360" type="line"/>
+      <point x="256" y="1360" type="line"/>
+    </contour>
+  </outline>
+</glyph>

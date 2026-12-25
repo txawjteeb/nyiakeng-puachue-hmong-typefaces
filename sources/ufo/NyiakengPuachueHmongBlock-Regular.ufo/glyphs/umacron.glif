@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="umacron" format="2">
+  <advance width="1348"/>
+  <unicode hex="016B"/>
+  <outline>
+    <contour>
+      <point x="444" y="1391" type="line"/>
+      <point x="444" y="1554" type="line"/>
+      <point x="904" y="1554" type="line"/>
+      <point x="904" y="1391" type="line"/>
+    </contour>
+    <contour>
+      <point x="52" y="0" type="line"/>
+      <point x="52" y="1119" type="line"/>
+      <point x="324" y="1119" type="line"/>
+      <point x="324" y="272" type="line"/>
+      <point x="1024" y="272" type="line"/>
+      <point x="1024" y="1119" type="line"/>
+      <point x="1296" y="1119" type="line"/>
+      <point x="1296" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

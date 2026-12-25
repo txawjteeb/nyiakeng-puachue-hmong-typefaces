@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cdotaccent" format="2">
+  <advance width="1232"/>
+  <unicode hex="010B"/>
+  <outline>
+    <contour>
+      <point x="609" y="1401" type="line"/>
+      <point x="609" y="1604" type="line"/>
+      <point x="811" y="1604" type="line"/>
+      <point x="811" y="1401" type="line"/>
+    </contour>
+    <contour>
+      <point x="88" y="0" type="line"/>
+      <point x="88" y="1174" type="line"/>
+      <point x="1196" y="1174" type="line"/>
+      <point x="1196" y="902" type="line"/>
+      <point x="360" y="902" type="line"/>
+      <point x="360" y="272" type="line"/>
+      <point x="1196" y="272" type="line"/>
+      <point x="1196" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

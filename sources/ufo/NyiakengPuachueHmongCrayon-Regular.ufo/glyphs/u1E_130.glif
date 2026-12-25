@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="u1E130" format="2">
+  <unicode hex="1E130"/>
+  <outline>
+    <contour>
+      <point x="-600" y="1582"/>
+      <point x="-615" y="1582"/>
+      <point x="-623" y="1595"/>
+      <point x="-629" y="1610"/>
+      <point x="-643" y="1613"/>
+      <point x="-658" y="1615"/>
+      <point x="-662" y="1630"/>
+      <point x="-660" y="1646"/>
+      <point x="-652" y="1659"/>
+      <point x="-661" y="1672"/>
+      <point x="-662" y="1688"/>
+      <point x="-661" y="1704"/>
+      <point x="-659" y="1719"/>
+      <point x="-652" y="1734"/>
+      <point x="-652" y="1750"/>
+      <point x="-657" y="1764"/>
+      <point x="-662" y="1779"/>
+      <point x="-662" y="1795"/>
+      <point x="-661" y="1811"/>
+      <point x="-662" y="1827"/>
+      <point x="-661" y="1843"/>
+      <point x="-661" y="1859"/>
+      <point x="-661" y="1875"/>
+      <point x="-661" y="1891"/>
+      <point x="-661" y="1906"/>
+      <point x="-662" y="1922"/>
+      <point x="-662" y="1938"/>
+      <point x="-662" y="1954"/>
+      <point x="-649" y="1957"/>
+      <point x="-634" y="1951"/>
+      <point x="-619" y="1949"/>
+      <point x="-604" y="1955"/>
+      <point x="-599" y="1966"/>
+      <point x="-613" y="1973"/>
+      <point x="-627" y="1979"/>
+      <point x="-631" y="1994"/>
+      <point x="-624" y="2008"/>
+      <point x="-634" y="2012"/>
+      <point x="-648" y="2005"/>
+      <point x="-654" y="2014"/>
+      <point x="-641" y="2023"/>
+      <point x="-632" y="2036"/>
+      <point x="-617" y="2042"/>
+      <point x="-602" y="2043"/>
+      <point x="-586" y="2042"/>
+      <point x="-571" y="2037"/>
+      <point x="-559" y="2027"/>
+      <point x="-551" y="2014"/>
+      <point x="-547" y="1998"/>
+      <point x="-551" y="1983"/>
+      <point x="-547" y="1968"/>
+      <point x="-546" y="1952"/>
+      <point x="-546" y="1936"/>
+      <point x="-552" y="1924"/>
+      <point x="-563" y="1917"/>
+      <point x="-567" y="1901"/>
+      <point x="-582" y="1896"/>
+      <point x="-596" y="1889"/>
+      <point x="-602" y="1875"/>
+      <point x="-601" y="1859"/>
+      <point x="-595" y="1844"/>
+      <point x="-592" y="1829"/>
+      <point x="-596" y="1814"/>
+      <point x="-603" y="1800"/>
+      <point x="-603" y="1784"/>
+      <point x="-604" y="1768"/>
+      <point x="-594" y="1761"/>
+      <point x="-581" y="1770"/>
+      <point x="-570" y="1782"/>
+      <point x="-573" y="1797"/>
+      <point x="-583" y="1809"/>
+      <point x="-576" y="1820"/>
+      <point x="-561" y="1817"/>
+      <point x="-552" y="1804"/>
+      <point x="-547" y="1790"/>
+      <point x="-547" y="1774"/>
+      <point x="-547" y="1758"/>
+      <point x="-547" y="1742"/>
+      <point x="-547" y="1726"/>
+      <point x="-547" y="1710"/>
+      <point x="-553" y="1696"/>
+      <point x="-553" y="1680"/>
+      <point x="-547" y="1666"/>
+      <point x="-547" y="1650"/>
+      <point x="-548" y="1634"/>
+      <point x="-552" y="1619"/>
+      <point x="-563" y="1608"/>
+      <point x="-575" y="1599"/>
+      <point x="-584" y="1587"/>
+    </contour>
+    <contour>
+      <point x="-571" y="1994"/>
+      <point x="-564" y="2007"/>
+      <point x="-568" y="2021"/>
+      <point x="-582" y="2027"/>
+      <point x="-591" y="2015"/>
+      <point x="-585" y="2001"/>
+    </contour>
+    <contour>
+      <point x="-550" y="1859"/>
+      <point x="-559" y="1869"/>
+      <point x="-558" y="1884"/>
+      <point x="-547" y="1888"/>
+      <point x="-546" y="1873"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2018" format="2">
+  <advance width="500"/>
+  <unicode hex="2018"/>
+  <outline>
+    <component base="stitch" xOffset="100" yOffset="1200"/>
+    <component base="stitch" xOffset="100" yOffset="1300"/>
+    <component base="stitch" xOffset="200" yOffset="1000"/>
+    <component base="stitch" xOffset="200" yOffset="1100"/>
+    <component base="stitch" xOffset="200" yOffset="1200"/>
+    <component base="stitch" xOffset="200" yOffset="1300"/>
+    <component base="stitch" xOffset="300" yOffset="1000"/>
+    <component base="stitch" xOffset="300" yOffset="1100"/>
+    <component base="stitch" xOffset="300" yOffset="1200"/>
+  </outline>
+</glyph>

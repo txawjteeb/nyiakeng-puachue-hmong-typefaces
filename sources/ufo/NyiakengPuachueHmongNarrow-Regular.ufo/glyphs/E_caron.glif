@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ecaron" format="2">
+  <advance width="723"/>
+  <unicode hex="011A"/>
+  <outline>
+    <contour>
+      <point x="415" y="1493" type="line"/>
+      <point x="175" y="1745" type="line"/>
+      <point x="236" y="1803" type="line"/>
+      <point x="415" y="1615" type="line"/>
+      <point x="595" y="1803" type="line"/>
+      <point x="656" y="1745" type="line"/>
+    </contour>
+    <contour>
+      <point x="707" y="0" type="line"/>
+      <point x="226" y="0" type="line" smooth="yes"/>
+      <point x="222" y="0"/>
+      <point x="207" y="3"/>
+      <point x="202" y="4" type="qcurve" smooth="yes"/>
+      <point x="151" y="14"/>
+      <point x="74" y="86"/>
+      <point x="60" y="136" type="qcurve" smooth="yes"/>
+      <point x="58" y="143"/>
+      <point x="54" y="166"/>
+      <point x="54" y="173" type="qcurve" smooth="yes"/>
+      <point x="54" y="1227" type="line" smooth="yes"/>
+      <point x="54" y="1232"/>
+      <point x="56" y="1247"/>
+      <point x="57" y="1251" type="qcurve" smooth="yes"/>
+      <point x="68" y="1302"/>
+      <point x="139" y="1379"/>
+      <point x="189" y="1393" type="qcurve" smooth="yes"/>
+      <point x="197" y="1395"/>
+      <point x="219" y="1400"/>
+      <point x="227" y="1400" type="qcurve" smooth="yes"/>
+      <point x="707" y="1400" type="line"/>
+      <point x="707" y="1260" type="line"/>
+      <point x="235" y="1260" type="line" smooth="yes"/>
+      <point x="222" y="1260"/>
+      <point x="194" y="1233"/>
+      <point x="194" y="1220" type="qcurve" smooth="yes"/>
+      <point x="194" y="770" type="line"/>
+      <point x="601" y="770" type="line"/>
+      <point x="601" y="630" type="line"/>
+      <point x="194" y="630" type="line"/>
+      <point x="194" y="182" type="line" smooth="yes"/>
+      <point x="194" y="168"/>
+      <point x="220" y="140"/>
+      <point x="234" y="140" type="qcurve" smooth="yes"/>
+      <point x="707" y="140" type="line"/>
+    </contour>
+  </outline>
+</glyph>

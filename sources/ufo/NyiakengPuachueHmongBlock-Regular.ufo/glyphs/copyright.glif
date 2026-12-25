@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="copyright" format="2">
+  <advance width="1963"/>
+  <unicode hex="00A9"/>
+  <outline>
+    <contour>
+      <point x="38" y="-98" type="line"/>
+      <point x="38" y="1698" type="line"/>
+      <point x="1925" y="1698" type="line"/>
+      <point x="1925" y="-98" type="line"/>
+    </contour>
+    <contour>
+      <point x="1729" y="98" type="line"/>
+      <point x="1729" y="1502" type="line"/>
+      <point x="234" y="1502" type="line"/>
+      <point x="234" y="98" type="line"/>
+    </contour>
+    <contour>
+      <point x="539" y="365" type="line"/>
+      <point x="539" y="1235" type="line"/>
+      <point x="1306" y="1235" type="line"/>
+      <point x="1306" y="1040" type="line"/>
+      <point x="735" y="1040" type="line"/>
+      <point x="735" y="560" type="line"/>
+      <point x="1306" y="560" type="line"/>
+      <point x="1306" y="365" type="line"/>
+    </contour>
+  </outline>
+</glyph>

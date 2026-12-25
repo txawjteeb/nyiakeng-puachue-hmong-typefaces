@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="igrave" format="2">
+  <advance width="448"/>
+  <unicode hex="00EC"/>
+  <outline>
+    <contour>
+      <point x="254" y="1327" type="line"/>
+      <point x="24" y="1577" type="line"/>
+      <point x="144" y="1688" type="line"/>
+      <point x="374" y="1438" type="line"/>
+    </contour>
+    <contour>
+      <point x="88" y="0" type="line"/>
+      <point x="88" y="1119" type="line"/>
+      <point x="360" y="1119" type="line"/>
+      <point x="360" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

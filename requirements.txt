@@ -4,6 +4,8 @@ numpy
 shapely
 opencv-python-headless
 scikit-image
+scipy
+cairocffi
 uharfbuzz
 ufoLib2
 fontbakery[googlefonts]

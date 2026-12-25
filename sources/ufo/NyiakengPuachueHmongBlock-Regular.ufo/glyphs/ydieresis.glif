@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ydieresis" format="2">
+  <advance width="1348"/>
+  <unicode hex="00FF"/>
+  <outline>
+    <contour>
+      <point x="393" y="1401" type="line"/>
+      <point x="393" y="1604" type="line"/>
+      <point x="595" y="1604" type="line"/>
+      <point x="595" y="1401" type="line"/>
+    </contour>
+    <contour>
+      <point x="753" y="1401" type="line"/>
+      <point x="753" y="1604" type="line"/>
+      <point x="955" y="1604" type="line"/>
+      <point x="955" y="1401" type="line"/>
+    </contour>
+    <contour>
+      <point x="243" y="-516" type="line"/>
+      <point x="243" y="-244" type="line"/>
+      <point x="1024" y="-244" type="line"/>
+      <point x="1024" y="0" type="line"/>
+      <point x="52" y="0" type="line"/>
+      <point x="52" y="1119" type="line"/>
+      <point x="324" y="1119" type="line"/>
+      <point x="324" y="272" type="line"/>
+      <point x="1024" y="272" type="line"/>
+      <point x="1024" y="1119" type="line"/>
+      <point x="1296" y="1119" type="line"/>
+      <point x="1296" y="-516" type="line"/>
+    </contour>
+  </outline>
+</glyph>

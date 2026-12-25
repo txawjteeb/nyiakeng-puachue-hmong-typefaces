@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2019" format="2">
+  <advance width="540"/>
+  <unicode hex="2019"/>
+  <outline>
+    <contour>
+      <point x="328" y="1140" type="line"/>
+      <point x="70" y="1227" type="line"/>
+      <point x="211" y="1644" type="line"/>
+      <point x="469" y="1556" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="K" format="2">
+  <advance width="991"/>
+  <unicode hex="004B"/>
+  <outline>
+    <contour>
+      <point x="795" y="0" type="line"/>
+      <point x="378" y="671" type="line"/>
+      <point x="232" y="489" type="line"/>
+      <point x="232" y="0" type="line"/>
+      <point x="88" y="0" type="line"/>
+      <point x="88" y="1360" type="line"/>
+      <point x="232" y="1360" type="line"/>
+      <point x="232" y="719" type="line"/>
+      <point x="748" y="1360" type="line"/>
+      <point x="932" y="1360" type="line"/>
+      <point x="474" y="790" type="line"/>
+      <point x="965" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

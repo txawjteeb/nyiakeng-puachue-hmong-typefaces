@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gbreve" format="2">
+  <advance width="1510"/>
+  <unicode hex="011E"/>
+  <outline>
+    <contour>
+      <point x="513" y="1812" type="line"/>
+      <point x="513" y="2114" type="line"/>
+      <point x="676" y="2114" type="line"/>
+      <point x="676" y="1975" type="line"/>
+      <point x="893" y="1975" type="line"/>
+      <point x="893" y="2114" type="line"/>
+      <point x="1056" y="2114" type="line"/>
+      <point x="1056" y="1812" type="line"/>
+    </contour>
+    <contour>
+      <point x="88" y="0" type="line"/>
+      <point x="88" y="1600" type="line"/>
+      <point x="1345" y="1600" type="line"/>
+      <point x="1345" y="1328" type="line"/>
+      <point x="360" y="1328" type="line"/>
+      <point x="360" y="272" type="line"/>
+      <point x="1184" y="272" type="line"/>
+      <point x="1184" y="621" type="line"/>
+      <point x="824" y="621" type="line"/>
+      <point x="824" y="893" type="line"/>
+      <point x="1456" y="893" type="line"/>
+      <point x="1456" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

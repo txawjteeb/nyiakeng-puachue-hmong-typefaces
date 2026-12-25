@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Q" format="2">
+  <advance width="1663"/>
+  <unicode hex="0051"/>
+  <outline>
+    <contour>
+      <point x="1413" y="-178" type="line"/>
+      <point x="1269" y="0" type="line"/>
+      <point x="88" y="0" type="line"/>
+      <point x="88" y="1600" type="line"/>
+      <point x="1506" y="1600" type="line"/>
+      <point x="1506" y="140" type="line"/>
+      <point x="1625" y="-8" type="line"/>
+    </contour>
+    <contour>
+      <point x="1051" y="272" type="line"/>
+      <point x="897" y="464" type="line"/>
+      <point x="1109" y="634" type="line"/>
+      <point x="1234" y="479" type="line"/>
+      <point x="1234" y="1328" type="line"/>
+      <point x="360" y="1328" type="line"/>
+      <point x="360" y="272" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bar" format="2">
+  <advance width="412"/>
+  <unicode hex="007C"/>
+  <outline>
+    <contour>
+      <point x="70" y="-253" type="line"/>
+      <point x="70" y="1786" type="line"/>
+      <point x="342" y="1786" type="line"/>
+      <point x="342" y="-253" type="line"/>
+    </contour>
+    <contour>
+      <point x="312" y="-223" type="line"/>
+      <point x="312" y="1756" type="line"/>
+      <point x="100" y="1756" type="line"/>
+      <point x="100" y="-223" type="line"/>
+    </contour>
+    <contour>
+      <point x="229" y="-409" type="line"/>
+      <point x="99" y="-279" type="line"/>
+      <point x="343" y="-279" type="line" smooth="yes"/>
+      <point x="351" y="-279"/>
+      <point x="368" y="-261"/>
+      <point x="368" y="-254" type="qcurve" smooth="yes"/>
+      <point x="368" y="1757" type="line"/>
+      <point x="498" y="1627" type="line"/>
+      <point x="498" y="-409" type="line"/>
+    </contour>
+  </outline>
+</glyph>

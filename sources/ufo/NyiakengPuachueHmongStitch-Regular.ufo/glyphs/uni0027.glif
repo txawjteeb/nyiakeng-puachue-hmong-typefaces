@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0027" format="2">
+  <advance width="400"/>
+  <unicode hex="0027"/>
+  <outline>
+    <component base="stitch" xOffset="100" yOffset="900"/>
+    <component base="stitch" xOffset="100" yOffset="1000"/>
+    <component base="stitch" xOffset="100" yOffset="1100"/>
+    <component base="stitch" xOffset="100" yOffset="1200"/>
+    <component base="stitch" xOffset="100" yOffset="1300"/>
+    <component base="stitch" xOffset="200" yOffset="900"/>
+    <component base="stitch" xOffset="200" yOffset="1000"/>
+    <component base="stitch" xOffset="200" yOffset="1100"/>
+    <component base="stitch" xOffset="200" yOffset="1200"/>
+    <component base="stitch" xOffset="200" yOffset="1300"/>
+  </outline>
+</glyph>

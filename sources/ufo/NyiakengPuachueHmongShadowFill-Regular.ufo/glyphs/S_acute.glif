@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Sacute" format="2">
+  <advance width="1485"/>
+  <unicode hex="015A"/>
+  <outline>
+    <contour>
+      <point x="694" y="1808" type="line"/>
+      <point x="574" y="1919" type="line"/>
+      <point x="804" y="2169" type="line"/>
+      <point x="924" y="2058" type="line"/>
+    </contour>
+    <contour>
+      <point x="111" y="0" type="line"/>
+      <point x="111" y="272" type="line"/>
+      <point x="1158" y="272" type="line"/>
+      <point x="1158" y="664" type="line"/>
+      <point x="62" y="664" type="line"/>
+      <point x="62" y="1600" type="line"/>
+      <point x="1294" y="1600" type="line"/>
+      <point x="1294" y="1328" type="line"/>
+      <point x="334" y="1328" type="line"/>
+      <point x="334" y="936" type="line"/>
+      <point x="1430" y="936" type="line"/>
+      <point x="1430" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="periodcentered" format="2">
+  <advance width="331"/>
+  <unicode hex="00B7"/>
+  <outline>
+    <contour>
+      <point x="27" y="659" type="qcurve" smooth="yes"/>
+      <point x="27" y="698"/>
+      <point x="64" y="762"/>
+      <point x="128" y="799"/>
+      <point x="167" y="799" type="qcurve" smooth="yes"/>
+      <point x="205" y="799"/>
+      <point x="268" y="761"/>
+      <point x="304" y="697"/>
+      <point x="304" y="659" type="qcurve" smooth="yes"/>
+      <point x="304" y="620"/>
+      <point x="266" y="558"/>
+      <point x="203" y="521"/>
+      <point x="165" y="521" type="qcurve" smooth="yes"/>
+      <point x="127" y="521"/>
+      <point x="64" y="559"/>
+      <point x="27" y="621"/>
+    </contour>
+    <contour>
+      <point x="69" y="661" type="qcurve" smooth="yes"/>
+      <point x="69" y="620"/>
+      <point x="126" y="563"/>
+      <point x="167" y="563" type="qcurve" smooth="yes"/>
+      <point x="193" y="563"/>
+      <point x="236" y="590"/>
+      <point x="262" y="634"/>
+      <point x="262" y="660" type="qcurve" smooth="yes"/>
+      <point x="262" y="700"/>
+      <point x="205" y="757"/>
+      <point x="165" y="757" type="qcurve" smooth="yes"/>
+      <point x="139" y="757"/>
+      <point x="95" y="730"/>
+      <point x="69" y="687"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cedilla" format="2">
+  <advance width="522"/>
+  <unicode hex="00B8"/>
+  <outline>
+    <contour>
+      <point x="83" y="-380" type="qcurve" smooth="yes"/>
+      <point x="83" y="-366"/>
+      <point x="102" y="-350"/>
+      <point x="116" y="-350" type="qcurve" smooth="yes"/>
+      <point x="122" y="-350"/>
+      <point x="140" y="-354"/>
+      <point x="147" y="-355" type="qcurve" smooth="yes"/>
+      <point x="166" y="-357"/>
+      <point x="204" y="-360"/>
+      <point x="223" y="-360" type="qcurve" smooth="yes"/>
+      <point x="247" y="-360"/>
+      <point x="301" y="-353"/>
+      <point x="349" y="-333"/>
+      <point x="379" y="-295"/>
+      <point x="379" y="-264" type="qcurve" smooth="yes"/>
+      <point x="379" y="-231"/>
+      <point x="345" y="-189"/>
+      <point x="291" y="-166"/>
+      <point x="263" y="-163" type="qcurve" smooth="yes"/>
+      <point x="253" y="-162"/>
+      <point x="221" y="-163"/>
+      <point x="213" y="-160" type="qcurve" smooth="yes"/>
+      <point x="194" y="-152"/>
+      <point x="194" y="-132" type="qcurve" smooth="yes"/>
+      <point x="194" y="-114"/>
+      <point x="218" y="-102"/>
+      <point x="233" y="-102" type="qcurve" smooth="yes"/>
+      <point x="284" y="-102"/>
+      <point x="378" y="-136"/>
+      <point x="439" y="-208"/>
+      <point x="439" y="-266" type="qcurve" smooth="yes"/>
+      <point x="439" y="-311"/>
+      <point x="399" y="-371"/>
+      <point x="335" y="-406"/>
+      <point x="258" y="-420"/>
+      <point x="221" y="-420" type="qcurve" smooth="yes"/>
+      <point x="197" y="-420"/>
+      <point x="149" y="-416"/>
+      <point x="126" y="-412" type="qcurve" smooth="yes"/>
+      <point x="120" y="-411"/>
+      <point x="104" y="-409"/>
+      <point x="99" y="-406" type="qcurve"/>
+      <point x="83" y="-398"/>
+    </contour>
+  </outline>
+</glyph>

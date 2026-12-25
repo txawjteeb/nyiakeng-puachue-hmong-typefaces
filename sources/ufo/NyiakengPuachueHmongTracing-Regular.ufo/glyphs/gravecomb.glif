@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gravecomb" format="2">
+  <unicode hex="0300"/>
+  <outline>
+    <contour>
+      <point x="-585" y="1364"/>
+      <point x="-597" y="1342"/>
+      <point x="-623" y="1342"/>
+      <point x="-635" y="1364"/>
+      <point x="-623" y="1386"/>
+      <point x="-597" y="1386"/>
+    </contour>
+    <contour>
+      <point x="-539" y="1318"/>
+      <point x="-551" y="1296"/>
+      <point x="-577" y="1296"/>
+      <point x="-589" y="1318"/>
+      <point x="-577" y="1340"/>
+      <point x="-551" y="1340"/>
+    </contour>
+    <contour>
+      <point x="-493" y="1271"/>
+      <point x="-505" y="1249"/>
+      <point x="-531" y="1249"/>
+      <point x="-543" y="1271"/>
+      <point x="-531" y="1293"/>
+      <point x="-505" y="1293"/>
+    </contour>
+    <contour>
+      <point x="-447" y="1225"/>
+      <point x="-459" y="1203"/>
+      <point x="-485" y="1203"/>
+      <point x="-497" y="1225"/>
+      <point x="-485" y="1247"/>
+      <point x="-459" y="1247"/>
+    </contour>
+    <contour>
+      <point x="-401" y="1178"/>
+      <point x="-413" y="1156"/>
+      <point x="-439" y="1156"/>
+      <point x="-451" y="1178"/>
+      <point x="-439" y="1200"/>
+      <point x="-413" y="1200"/>
+    </contour>
+    <contour>
+      <point x="-355" y="1132"/>
+      <point x="-367" y="1110"/>
+      <point x="-393" y="1110"/>
+      <point x="-405" y="1132"/>
+      <point x="-393" y="1154"/>
+      <point x="-367" y="1154"/>
+    </contour>
+  </outline>
+</glyph>

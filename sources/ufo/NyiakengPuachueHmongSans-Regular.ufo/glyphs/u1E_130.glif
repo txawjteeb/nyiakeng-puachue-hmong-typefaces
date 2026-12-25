@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="u1E130" format="2">
+  <unicode hex="1E130"/>
+  <outline>
+    <contour>
+      <point x="-524" y="1580" type="line"/>
+      <point x="-656" y="1580" type="line"/>
+      <point x="-656" y="1936" type="line"/>
+      <point x="-524" y="1936" type="line"/>
+    </contour>
+  </outline>
+</glyph>

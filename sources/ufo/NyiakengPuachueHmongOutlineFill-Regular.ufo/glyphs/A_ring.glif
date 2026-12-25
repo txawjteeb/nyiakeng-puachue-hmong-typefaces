@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Aring" format="2">
+  <advance width="1193"/>
+  <unicode hex="00C5"/>
+  <outline>
+    <contour>
+      <point x="345" y="1663" type="qcurve" smooth="yes"/>
+      <point x="345" y="1737"/>
+      <point x="410" y="1850"/>
+      <point x="525" y="1915"/>
+      <point x="598" y="1915" type="qcurve" smooth="yes"/>
+      <point x="671" y="1915"/>
+      <point x="784" y="1849"/>
+      <point x="848" y="1734"/>
+      <point x="848" y="1662" type="qcurve" smooth="yes"/>
+      <point x="848" y="1589"/>
+      <point x="783" y="1476"/>
+      <point x="669" y="1411"/>
+      <point x="596" y="1411" type="qcurve" smooth="yes"/>
+      <point x="523" y="1411"/>
+      <point x="410" y="1476"/>
+      <point x="345" y="1590"/>
+    </contour>
+    <contour>
+      <point x="552" y="1664" type="qcurve" smooth="yes"/>
+      <point x="552" y="1639"/>
+      <point x="572" y="1617"/>
+      <point x="597" y="1617" type="qcurve" smooth="yes"/>
+      <point x="622" y="1617"/>
+      <point x="641" y="1641"/>
+      <point x="641" y="1665" type="qcurve" smooth="yes"/>
+      <point x="641" y="1689"/>
+      <point x="618" y="1709"/>
+      <point x="595" y="1709" type="qcurve" smooth="yes"/>
+      <point x="551" y="1709"/>
+    </contour>
+    <contour>
+      <point x="948" y="0" type="line"/>
+      <point x="827" y="353" type="line"/>
+      <point x="366" y="353" type="line"/>
+      <point x="245" y="0" type="line"/>
+      <point x="8" y="0" type="line"/>
+      <point x="476" y="1362" type="line"/>
+      <point x="717" y="1362" type="line"/>
+      <point x="1185" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="750" y="577" type="line"/>
+      <point x="597" y="1023" type="line"/>
+      <point x="443" y="577" type="line"/>
+    </contour>
+  </outline>
+</glyph>

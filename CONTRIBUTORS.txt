@@ -1,6 +1,6 @@
 # People and projects that contributed to this repository.
 
 txawjteeb (https://github.com/txawjteeb)
-The Noto Project Authors (https://github.com/notofonts/nyiakeng-puachue-hmong): letter proportions in Hand, Pen, Brush and DryBrush
+The Noto Project Authors (https://github.com/notofonts/nyiakeng-puachue-hmong): letter proportions in the families listed in README.md
 
 # AI tools used: Claude, by Anthropic. See README.md.

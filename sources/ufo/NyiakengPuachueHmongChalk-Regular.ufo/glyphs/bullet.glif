@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bullet" format="2">
+  <advance width="275"/>
+  <unicode hex="2022"/>
+  <outline>
+    <contour>
+      <point x="124" y="569"/>
+      <point x="108" y="573"/>
+      <point x="94" y="579"/>
+      <point x="82" y="589"/>
+      <point x="72" y="602"/>
+      <point x="66" y="616"/>
+      <point x="63" y="631"/>
+      <point x="65" y="647"/>
+      <point x="72" y="661"/>
+      <point x="82" y="672"/>
+      <point x="94" y="683"/>
+      <point x="108" y="690"/>
+      <point x="117" y="702"/>
+      <point x="133" y="704"/>
+      <point x="148" y="704"/>
+      <point x="164" y="700"/>
+      <point x="172" y="687"/>
+      <point x="185" y="680"/>
+      <point x="194" y="667"/>
+      <point x="206" y="657"/>
+      <point x="212" y="643"/>
+      <point x="207" y="628"/>
+      <point x="206" y="613"/>
+      <point x="199" y="599"/>
+      <point x="188" y="587"/>
+      <point x="176" y="578"/>
+      <point x="161" y="573"/>
+      <point x="146" y="571"/>
+      <point x="133" y="579"/>
+    </contour>
+  </outline>
+</glyph>

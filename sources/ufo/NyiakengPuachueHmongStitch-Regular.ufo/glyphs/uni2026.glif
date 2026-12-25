@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2026" format="2">
+  <advance width="1200"/>
+  <unicode hex="2026"/>
+  <outline>
+    <component base="stitch" xOffset="100"/>
+    <component base="stitch" xOffset="100" yOffset="100"/>
+    <component base="stitch" xOffset="200"/>
+    <component base="stitch" xOffset="200" yOffset="100"/>
+    <component base="stitch" xOffset="500"/>
+    <component base="stitch" xOffset="500" yOffset="100"/>
+    <component base="stitch" xOffset="600"/>
+    <component base="stitch" xOffset="600" yOffset="100"/>
+    <component base="stitch" xOffset="900"/>
+    <component base="stitch" xOffset="900" yOffset="100"/>
+    <component base="stitch" xOffset="1000"/>
+    <component base="stitch" xOffset="1000" yOffset="100"/>
+  </outline>
+</glyph>

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="T" format="2">
+  <advance width="1004"/>
+  <unicode hex="0054"/>
+  <outline>
+    <contour>
+      <point x="472" y="1270" type="line"/>
+      <point x="59" y="1270" type="line" smooth="yes"/>
+      <point x="48" y="1270"/>
+      <point x="32" y="1290"/>
+      <point x="32" y="1300" type="qcurve" smooth="yes"/>
+      <point x="32" y="1310"/>
+      <point x="48" y="1330"/>
+      <point x="58" y="1330" type="qcurve" smooth="yes"/>
+      <point x="946" y="1330" type="line" smooth="yes"/>
+      <point x="957" y="1330"/>
+      <point x="972" y="1310"/>
+      <point x="972" y="1300" type="qcurve" smooth="yes"/>
+      <point x="972" y="1290"/>
+      <point x="957" y="1270"/>
+      <point x="947" y="1270" type="qcurve" smooth="yes"/>
+      <point x="532" y="1270" type="line"/>
+      <point x="532" y="-5" type="line" smooth="yes"/>
+      <point x="532" y="-16"/>
+      <point x="511" y="-30"/>
+      <point x="501" y="-30" type="qcurve" smooth="yes"/>
+      <point x="491" y="-30"/>
+      <point x="472" y="-13"/>
+      <point x="472" y="-4" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

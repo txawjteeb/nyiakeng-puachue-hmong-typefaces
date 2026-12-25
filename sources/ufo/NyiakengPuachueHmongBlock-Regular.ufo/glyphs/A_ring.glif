@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Aring" format="2">
+  <advance width="1472"/>
+  <unicode hex="00C5"/>
+  <outline>
+    <contour>
+      <point x="504" y="1772" type="line"/>
+      <point x="504" y="2215" type="line"/>
+      <point x="968" y="2215" type="line"/>
+      <point x="968" y="1772" type="line"/>
+    </contour>
+    <contour>
+      <point x="804" y="1935" type="line"/>
+      <point x="804" y="2052" type="line"/>
+      <point x="668" y="2052" type="line"/>
+      <point x="668" y="1935" type="line"/>
+    </contour>
+    <contour>
+      <point x="1148" y="0" type="line"/>
+      <point x="1148" y="494" type="line"/>
+      <point x="324" y="494" type="line"/>
+      <point x="324" y="0" type="line"/>
+      <point x="52" y="0" type="line"/>
+      <point x="52" y="1600" type="line"/>
+      <point x="1420" y="1600" type="line"/>
+      <point x="1420" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1148" y="766" type="line"/>
+      <point x="1148" y="1328" type="line"/>
+      <point x="324" y="1328" type="line"/>
+      <point x="324" y="766" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="grave" format="2">
+  <advance width="492"/>
+  <unicode hex="0060"/>
+  <outline>
+    <contour>
+      <point x="156" y="1364"/>
+      <point x="144" y="1342"/>
+      <point x="118" y="1342"/>
+      <point x="105" y="1364"/>
+      <point x="118" y="1386"/>
+      <point x="144" y="1386"/>
+    </contour>
+    <contour>
+      <point x="202" y="1318"/>
+      <point x="190" y="1296"/>
+      <point x="164" y="1296"/>
+      <point x="151" y="1318"/>
+      <point x="164" y="1340"/>
+      <point x="190" y="1340"/>
+    </contour>
+    <contour>
+      <point x="248" y="1271"/>
+      <point x="236" y="1249"/>
+      <point x="210" y="1249"/>
+      <point x="197" y="1271"/>
+      <point x="210" y="1293"/>
+      <point x="236" y="1293"/>
+    </contour>
+    <contour>
+      <point x="294" y="1225"/>
+      <point x="282" y="1203"/>
+      <point x="256" y="1203"/>
+      <point x="243" y="1225"/>
+      <point x="256" y="1247"/>
+      <point x="282" y="1247"/>
+    </contour>
+    <contour>
+      <point x="340" y="1178"/>
+      <point x="328" y="1156"/>
+      <point x="302" y="1156"/>
+      <point x="289" y="1178"/>
+      <point x="302" y="1200"/>
+      <point x="328" y="1200"/>
+    </contour>
+    <contour>
+      <point x="386" y="1132"/>
+      <point x="374" y="1110"/>
+      <point x="348" y="1110"/>
+      <point x="335" y="1132"/>
+      <point x="348" y="1154"/>
+      <point x="374" y="1154"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ocircumflex" format="2">
+  <advance width="1522"/>
+  <unicode hex="00D4"/>
+  <outline>
+    <contour>
+      <point x="912" y="1797" type="line"/>
+      <point x="761" y="1955" type="line"/>
+      <point x="610" y="1797" type="line"/>
+      <point x="492" y="1910" type="line"/>
+      <point x="761" y="2192" type="line"/>
+      <point x="1030" y="1910" type="line"/>
+    </contour>
+    <contour>
+      <point x="52" y="0" type="line"/>
+      <point x="52" y="1600" type="line"/>
+      <point x="1470" y="1600" type="line"/>
+      <point x="1470" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1198" y="272" type="line"/>
+      <point x="1198" y="1328" type="line"/>
+      <point x="324" y="1328" type="line"/>
+      <point x="324" y="272" type="line"/>
+    </contour>
+  </outline>
+</glyph>

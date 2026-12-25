@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Edotaccent" format="2">
+  <advance width="1348"/>
+  <unicode hex="0116"/>
+  <outline>
+    <contour>
+      <point x="671" y="1882" type="line"/>
+      <point x="671" y="2085" type="line"/>
+      <point x="873" y="2085" type="line"/>
+      <point x="873" y="1882" type="line"/>
+    </contour>
+    <contour>
+      <point x="843" y="1912" type="line"/>
+      <point x="843" y="2055" type="line"/>
+      <point x="701" y="2055" type="line"/>
+      <point x="701" y="1912" type="line"/>
+    </contour>
+    <contour>
+      <point x="830" y="1726" type="line"/>
+      <point x="700" y="1856" type="line"/>
+      <point x="871" y="1856" type="line" smooth="yes"/>
+      <point x="882" y="1856"/>
+      <point x="899" y="1875"/>
+      <point x="899" y="1885" type="qcurve" smooth="yes"/>
+      <point x="899" y="2056" type="line"/>
+      <point x="1029" y="1926" type="line"/>
+      <point x="1029" y="1726" type="line"/>
+    </contour>
+    <contour>
+      <point x="88" y="0" type="line"/>
+      <point x="88" y="1600" type="line"/>
+      <point x="1320" y="1600" type="line"/>
+      <point x="1320" y="1328" type="line"/>
+      <point x="360" y="1328" type="line"/>
+      <point x="360" y="936" type="line"/>
+      <point x="1122" y="936" type="line"/>
+      <point x="1122" y="664" type="line"/>
+      <point x="360" y="664" type="line"/>
+      <point x="360" y="272" type="line"/>
+      <point x="1320" y="272" type="line"/>
+      <point x="1320" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1290" y="30" type="line"/>
+      <point x="1290" y="242" type="line"/>
+      <point x="359" y="242" type="line" smooth="yes"/>
+      <point x="350" y="242"/>
+      <point x="330" y="263"/>
+      <point x="330" y="272" type="qcurve" smooth="yes"/>
+      <point x="330" y="664" type="line" smooth="yes"/>
+      <point x="330" y="673"/>
+      <point x="350" y="694"/>
+      <point x="359" y="694" type="qcurve" smooth="yes"/>
+      <point x="1092" y="694" type="line"/>
+      <point x="1092" y="906" type="line"/>
+      <point x="358" y="906" type="line" smooth="yes"/>
+      <point x="349" y="906"/>
+      <point x="330" y="927"/>
+      <point x="330" y="936" type="qcurve" smooth="yes"/>
+      <point x="330" y="1328" type="line" smooth="yes"/>
+      <point x="330" y="1337"/>
+      <point x="350" y="1358"/>
+      <point x="359" y="1358" type="qcurve" smooth="yes"/>
+      <point x="1290" y="1358" type="line"/>
+      <point x="1290" y="1570" type="line"/>
+      <point x="118" y="1570" type="line"/>
+      <point x="118" y="30" type="line"/>
+    </contour>
+    <contour>
+      <point x="516" y="962" type="line"/>
+      <point x="386" y="962" type="line"/>
+      <point x="386" y="1302" type="line"/>
+      <point x="1321" y="1302" type="line" smooth="yes"/>
+      <point x="1329" y="1302"/>
+      <point x="1346" y="1320"/>
+      <point x="1346" y="1328" type="qcurve" smooth="yes"/>
+      <point x="1346" y="1571" type="line"/>
+      <point x="1476" y="1441" type="line"/>
+      <point x="1476" y="1172" type="line"/>
+      <point x="516" y="1172" type="line"/>
+    </contour>
+    <contour>
+      <point x="516" y="298" type="line"/>
+      <point x="386" y="298" type="line"/>
+      <point x="386" y="638" type="line"/>
+      <point x="1123" y="638" type="line" smooth="yes"/>
+      <point x="1131" y="638"/>
+      <point x="1148" y="657"/>
+      <point x="1148" y="664" type="qcurve" smooth="yes"/>
+      <point x="1148" y="907" type="line"/>
+      <point x="1278" y="777" type="line"/>
+      <point x="1278" y="508" type="line"/>
+      <point x="516" y="508" type="line"/>
+    </contour>
+    <contour>
+      <point x="247" y="-156" type="line"/>
+      <point x="117" y="-26" type="line"/>
+      <point x="1322" y="-26" type="line" smooth="yes"/>
+      <point x="1330" y="-26"/>
+      <point x="1346" y="-7"/>
+      <point x="1346" y="1" type="qcurve" smooth="yes"/>
+      <point x="1346" y="243" type="line"/>
+      <point x="1476" y="113" type="line"/>
+      <point x="1476" y="-156" type="line"/>
+    </contour>
+  </outline>
+</glyph>

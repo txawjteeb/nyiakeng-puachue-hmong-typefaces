@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="adieresis" format="2">
+  <advance width="1391"/>
+  <unicode hex="00E4"/>
+  <outline>
+    <contour>
+      <point x="400" y="1401" type="line"/>
+      <point x="400" y="1604" type="line"/>
+      <point x="603" y="1604" type="line"/>
+      <point x="603" y="1401" type="line"/>
+    </contour>
+    <contour>
+      <point x="760" y="1401" type="line"/>
+      <point x="760" y="1604" type="line"/>
+      <point x="963" y="1604" type="line"/>
+      <point x="963" y="1401" type="line"/>
+    </contour>
+    <contour>
+      <point x="59" y="0" type="line"/>
+      <point x="59" y="749" type="line"/>
+      <point x="1032" y="749" type="line"/>
+      <point x="1032" y="902" type="line"/>
+      <point x="250" y="902" type="line"/>
+      <point x="250" y="1174" type="line"/>
+      <point x="1304" y="1174" type="line"/>
+      <point x="1304" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1032" y="272" type="line"/>
+      <point x="1032" y="477" type="line"/>
+      <point x="331" y="477" type="line"/>
+      <point x="331" y="272" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Uring" format="2">
+  <advance width="1569"/>
+  <unicode hex="016E"/>
+  <outline>
+    <contour>
+      <point x="553" y="1772" type="line"/>
+      <point x="553" y="2215" type="line"/>
+      <point x="1016" y="2215" type="line"/>
+      <point x="1016" y="1772" type="line"/>
+    </contour>
+    <contour>
+      <point x="853" y="1935" type="line"/>
+      <point x="853" y="2052" type="line"/>
+      <point x="716" y="2052" type="line"/>
+      <point x="716" y="1935" type="line"/>
+    </contour>
+    <contour>
+      <point x="88" y="0" type="line"/>
+      <point x="88" y="1600" type="line"/>
+      <point x="360" y="1600" type="line"/>
+      <point x="360" y="272" type="line"/>
+      <point x="1209" y="272" type="line"/>
+      <point x="1209" y="1600" type="line"/>
+      <point x="1481" y="1600" type="line"/>
+      <point x="1481" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

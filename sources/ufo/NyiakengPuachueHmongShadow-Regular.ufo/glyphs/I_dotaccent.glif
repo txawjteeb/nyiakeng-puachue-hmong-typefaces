@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Idotaccent" format="2">
+  <advance width="448"/>
+  <unicode hex="0130"/>
+  <outline>
+    <contour>
+      <point x="123" y="1882" type="line"/>
+      <point x="123" y="2085" type="line"/>
+      <point x="325" y="2085" type="line"/>
+      <point x="325" y="1882" type="line"/>
+    </contour>
+    <contour>
+      <point x="295" y="1912" type="line"/>
+      <point x="295" y="2055" type="line"/>
+      <point x="153" y="2055" type="line"/>
+      <point x="153" y="1912" type="line"/>
+    </contour>
+    <contour>
+      <point x="282" y="1726" type="line"/>
+      <point x="152" y="1856" type="line"/>
+      <point x="323" y="1856" type="line" smooth="yes"/>
+      <point x="334" y="1856"/>
+      <point x="351" y="1875"/>
+      <point x="351" y="1885" type="qcurve" smooth="yes"/>
+      <point x="351" y="2056" type="line"/>
+      <point x="481" y="1926" type="line"/>
+      <point x="481" y="1726" type="line"/>
+    </contour>
+    <contour>
+      <point x="88" y="0" type="line"/>
+      <point x="88" y="1600" type="line"/>
+      <point x="360" y="1600" type="line"/>
+      <point x="360" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="330" y="30" type="line"/>
+      <point x="330" y="1570" type="line"/>
+      <point x="118" y="1570" type="line"/>
+      <point x="118" y="30" type="line"/>
+    </contour>
+    <contour>
+      <point x="247" y="-156" type="line"/>
+      <point x="117" y="-26" type="line"/>
+      <point x="361" y="-26" type="line" smooth="yes"/>
+      <point x="368" y="-26"/>
+      <point x="386" y="-8"/>
+      <point x="386" y="0" type="qcurve" smooth="yes"/>
+      <point x="386" y="1571" type="line"/>
+      <point x="516" y="1441" type="line"/>
+      <point x="516" y="-156" type="line"/>
+    </contour>
+  </outline>
+</glyph>

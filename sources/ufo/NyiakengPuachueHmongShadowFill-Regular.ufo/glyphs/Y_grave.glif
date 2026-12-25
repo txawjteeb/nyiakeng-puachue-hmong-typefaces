@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ygrave" format="2">
+  <advance width="1470"/>
+  <unicode hex="1EF2"/>
+  <outline>
+    <contour>
+      <point x="765" y="1808" type="line"/>
+      <point x="535" y="2058" type="line"/>
+      <point x="655" y="2169" type="line"/>
+      <point x="885" y="1919" type="line"/>
+    </contour>
+    <contour>
+      <point x="599" y="0" type="line"/>
+      <point x="599" y="643" type="line"/>
+      <point x="51" y="643" type="line"/>
+      <point x="51" y="1600" type="line"/>
+      <point x="323" y="1600" type="line"/>
+      <point x="323" y="915" type="line"/>
+      <point x="1147" y="915" type="line"/>
+      <point x="1147" y="1600" type="line"/>
+      <point x="1419" y="1600" type="line"/>
+      <point x="1419" y="643" type="line"/>
+      <point x="871" y="643" type="line"/>
+      <point x="871" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

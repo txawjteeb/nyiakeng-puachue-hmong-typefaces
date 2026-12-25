@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="abreve" format="2">
+  <advance width="1391"/>
+  <unicode hex="0103"/>
+  <outline>
+    <contour>
+      <point x="410" y="1331" type="line"/>
+      <point x="410" y="1633" type="line"/>
+      <point x="573" y="1633" type="line"/>
+      <point x="573" y="1494" type="line"/>
+      <point x="790" y="1494" type="line"/>
+      <point x="790" y="1633" type="line"/>
+      <point x="953" y="1633" type="line"/>
+      <point x="953" y="1331" type="line"/>
+    </contour>
+    <contour>
+      <point x="59" y="0" type="line"/>
+      <point x="59" y="749" type="line"/>
+      <point x="1032" y="749" type="line"/>
+      <point x="1032" y="902" type="line"/>
+      <point x="250" y="902" type="line"/>
+      <point x="250" y="1174" type="line"/>
+      <point x="1304" y="1174" type="line"/>
+      <point x="1304" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1032" y="272" type="line"/>
+      <point x="1032" y="477" type="line"/>
+      <point x="331" y="477" type="line"/>
+      <point x="331" y="272" type="line"/>
+    </contour>
+  </outline>
+</glyph>
