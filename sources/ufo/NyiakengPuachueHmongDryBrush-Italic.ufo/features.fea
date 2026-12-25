@@ -123,7 +123,7 @@ feature mark {
   pos base u1E108.v1 <anchor 1147 1512> mark @T;
   pos base u1E109.v1 <anchor 1109 1536> mark @T;
   pos base u1E10A.v1 <anchor 1187 1518> mark @T;
-  pos base u1E10B.v1 <anchor 1186 1554> mark @T;
+  pos base u1E10B.v1 <anchor 1188 1554> mark @T;
   pos base u1E10C.v1 <anchor 1204 1512> mark @T;
   pos base u1E10D.v1 <anchor 1150 1567> mark @T;
   pos base u1E10E.v1 <anchor 1081 1522> mark @T;
@@ -154,7 +154,7 @@ feature mark {
   pos base u1E127.v1 <anchor 1085 1512> mark @T;
   pos base u1E128.v1 <anchor 1168 1524> mark @T;
   pos base u1E129.v1 <anchor 1057 1527> mark @T;
-  pos base u1E12A.v1 <anchor 1088 1512> mark @T;
+  pos base u1E12A.v1 <anchor 1081 1512> mark @T;
   pos base u1E12B.v1 <anchor 986 1512> mark @T;
   pos base u1E12C.v1 <anchor 1086 1512> mark @T;
   pos base u1E137.v1 <anchor 954 1512> mark @T;
@@ -187,7 +187,7 @@ feature mark {
   pos base u1E108.v2 <anchor 1169 1512> mark @T;
   pos base u1E109.v2 <anchor 1080 1512> mark @T;
   pos base u1E10A.v2 <anchor 1235 1615> mark @T;
-  pos base u1E10B.v2 <anchor 1145 1512> mark @T;
+  pos base u1E10B.v2 <anchor 1144 1512> mark @T;
   pos base u1E10C.v2 <anchor 1129 1512> mark @T;
   pos base u1E10D.v2 <anchor 1128 1512> mark @T;
   pos base u1E10E.v2 <anchor 1088 1512> mark @T;
@@ -218,7 +218,7 @@ feature mark {
   pos base u1E127.v2 <anchor 1063 1512> mark @T;
   pos base u1E128.v2 <anchor 1156 1515> mark @T;
   pos base u1E129.v2 <anchor 1061 1512> mark @T;
-  pos base u1E12A.v2 <anchor 1094 1512> mark @T;
+  pos base u1E12A.v2 <anchor 1087 1512> mark @T;
   pos base u1E12B.v2 <anchor 1048 1512> mark @T;
   pos base u1E12C.v2 <anchor 1069 1512> mark @T;
   pos base u1E137.v2 <anchor 954 1512> mark @T;

@@ -59,7 +59,7 @@ feature mark {
   pos base u1E108 <anchor 412 758> mark @TONE;
   pos base u1E109 <anchor 387 758> mark @TONE;
   pos base u1E10A <anchor 441 758> mark @TONE;
-  pos base u1E10B <anchor 385 766> mark @TONE;
+  pos base u1E10B <anchor 392 767> mark @TONE;
   pos base u1E10C <anchor 408 758> mark @TONE;
   pos base u1E10D <anchor 371 758> mark @TONE;
   pos base u1E10E <anchor 368 758> mark @TONE;
@@ -90,7 +90,7 @@ feature mark {
   pos base u1E127 <anchor 366 758> mark @TONE;
   pos base u1E128 <anchor 413 788> mark @TONE;
   pos base u1E129 <anchor 360 758> mark @TONE;
-  pos base u1E12A <anchor 384 758> mark @TONE;
+  pos base u1E12A <anchor 387 758> mark @TONE;
   pos base u1E12B <anchor 335 758> mark @TONE;
   pos base u1E12C <anchor 374 758> mark @TONE;
   pos base u1E137 <anchor 302 758> mark @TONE;
@@ -123,7 +123,7 @@ feature mark {
   pos base u1E108.alt1 <anchor 412 762> mark @TONE;
   pos base u1E109.alt1 <anchor 389 758> mark @TONE;
   pos base u1E10A.alt1 <anchor 454 758> mark @TONE;
-  pos base u1E10B.alt1 <anchor 390 758> mark @TONE;
+  pos base u1E10B.alt1 <anchor 391 758> mark @TONE;
   pos base u1E10C.alt1 <anchor 399 758> mark @TONE;
   pos base u1E10D.alt1 <anchor 383 758> mark @TONE;
   pos base u1E10E.alt1 <anchor 377 758> mark @TONE;
@@ -154,7 +154,7 @@ feature mark {
   pos base u1E127.alt1 <anchor 354 758> mark @TONE;
   pos base u1E128.alt1 <anchor 401 758> mark @TONE;
   pos base u1E129.alt1 <anchor 353 758> mark @TONE;
-  pos base u1E12A.alt1 <anchor 379 758> mark @TONE;
+  pos base u1E12A.alt1 <anchor 381 758> mark @TONE;
   pos base u1E12B.alt1 <anchor 328 758> mark @TONE;
   pos base u1E12C.alt1 <anchor 373 758> mark @TONE;
   pos base u1E137.alt1 <anchor 307 758> mark @TONE;
@@ -187,7 +187,7 @@ feature mark {
   pos base u1E108.alt2 <anchor 407 758> mark @TONE;
   pos base u1E109.alt2 <anchor 396 758> mark @TONE;
   pos base u1E10A.alt2 <anchor 450 771> mark @TONE;
-  pos base u1E10B.alt2 <anchor 392 763> mark @TONE;
+  pos base u1E10B.alt2 <anchor 395 763> mark @TONE;
   pos base u1E10C.alt2 <anchor 403 759> mark @TONE;
   pos base u1E10D.alt2 <anchor 379 758> mark @TONE;
   pos base u1E10E.alt2 <anchor 381 758> mark @TONE;
@@ -218,7 +218,7 @@ feature mark {
   pos base u1E127.alt2 <anchor 378 758> mark @TONE;
   pos base u1E128.alt2 <anchor 406 776> mark @TONE;
   pos base u1E129.alt2 <anchor 344 758> mark @TONE;
-  pos base u1E12A.alt2 <anchor 363 758> mark @TONE;
+  pos base u1E12A.alt2 <anchor 366 758> mark @TONE;
   pos base u1E12B.alt2 <anchor 330 758> mark @TONE;
   pos base u1E12C.alt2 <anchor 364 758> mark @TONE;
   pos base u1E137.alt2 <anchor 308 758> mark @TONE;
